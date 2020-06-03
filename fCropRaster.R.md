@@ -1,3 +1,5 @@
+Function to crop one- or multi.dimensional raster files
+
 ### Source
 https://github.com/terrasys/ScaleP/blob/master/functions/fCropRaster.R
 
