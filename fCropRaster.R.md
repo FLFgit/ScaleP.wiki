@@ -1,3 +1,5 @@
+###Source
+functions/fCropRaster.R
 ### Parameter
 * RU.DIR -> Verzeichnis mit der Bezugseinheitendatei
 * RU.SHP -> Name der Bezugseinheitendatei (Shape-Format)
