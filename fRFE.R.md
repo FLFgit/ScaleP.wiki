@@ -17,15 +17,15 @@ https://github.com/terrasys/ScaleP/blob/master/functions/fRFE.R
 * UPTRAIN=TRUE -> option: if CLASS=TRUE, UPTRAIN function is TRUE
 
 ### Result
-* [SAMPLE.SHP]_[T.PM]_RFE_BestVariables.txt -> list of best performing variables
-* [SAMPLE.SHP]_[T.PM]_RFE_OA.txt -> model overall accuracy
-* [SAMPLE.SHP]_[T.PM]_RFE_IMP.csv -> variable importance of best performing variables
-* [SAMPLE.SHP]_[T.PM]_RFE_ACC.csv -> variable-specific accuracy metrics
-* [SAMPLE.SHP]_[T.PM]_RFE.pdf -> plot of variable-specific accuracy metrics
+* [SAMPLE.SHP]_[T.PM]_RFE-BV.txt -> list of best performing variables
+* [SAMPLE.SHP]_[T.PM]_RFE-OA.txt -> model overall accuracy
+* [SAMPLE.SHP]_[T.PM]_RFE-IMP.csv -> variable importance of best performing variables
+* [SAMPLE.SHP]_[T.PM]_RFE-ACC.csv -> variable-specific accuracy metrics
+* [SAMPLE.SHP]_[T.PM]_RFE-ACC.pdf -> plot of variable-specific accuracy metrics
 
 #### Numeric prediction
-* [SAMPLE.SHP]_[T.PM]_DP.pdf  -> density end ECDF plots of training and test data sets
+* [SAMPLE.SHP]_[T.PM]_RFE-DP.pdf  -> density end ECDF plots of training and test data sets
 
 #### Classification
-* [SAMPLE.SHP]_[T.PM]_BP.pdf -> barplot of class proportions for test and training data
-* [SAMPLE.SHP]_[T.PM]_RFE_CV.csv -> confusion matrix
+* [SAMPLE.SHP]_[T.PM]_RFE-BP.pdf -> barplot of class proportions for test and training data
+* [SAMPLE.SHP]_[T.PM]_RFE-CV.csv -> confusion matrix
