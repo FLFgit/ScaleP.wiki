@@ -8,7 +8,7 @@ https://github.com/terrasys/ScaleP/blob/master/functions/fTerrA.R
 * DEM -> name digital elevation model (DEM)
 * DEM.FRM -> format of DEM file
 * OUT.DIR -> directory containing result
-* TA.PF -> prefix for resulting terrain attributes
+* TA.PF -> prefix of resulting terrain attributes
 * TCI=TRUE -> option: TCI calculation is TRUE
 * P.CA1 -> minimal parameter (threshold of catchment area)
 * P.CA2 -> maximum parameter (threshold of catchment area)
@@ -28,4 +28,4 @@ https://github.com/terrasys/ScaleP/blob/master/functions/fTerrA.R
 
 ### Result
 * names\_TA.txt -> conversion table of terrain attributes names and resulting raster files
-* TA[1…n].sgrd -> names of resulting raster files using prefix TA and file number
+* TA[1…n].sgrd -> names of resulting raster files using prefix TA.PF and file number
