@@ -28,4 +28,4 @@ https://github.com/terrasys/ScaleP/blob/master/functions/fTerrA.R
 
 ### Result
 * names\_TA.txt -> conversion table of terrain attributes names and resulting raster files
-* TA[1…n].sgrd & names of resulting raster files using prefix TA and file number
+* TA[1…n].sgrd -> names of resulting raster files using prefix TA and file number
