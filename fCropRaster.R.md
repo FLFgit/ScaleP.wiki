@@ -4,9 +4,9 @@ Function to crop one- or multi.dimensional raster files
 https://github.com/terrasys/ScaleP/blob/master/functions/fCropRaster.R
 
 ### Parameter
-* RU.DIR -> directory with reference unit file
-* RU.SHP -> reference unit file (shape format)
-* RASTER.DIR -> directory with raster file
+* RU.DIR -> directory containing reference unit (RU) file
+* RU.SHP -> name of reference unit shape file
+* RASTER.DIR -> directory containing raster file
 * RASTER.GRD -> name of raster file
 * RASTER.FRM -> format of raster file (*.tif, *.asc, *.sgrd)
 * RASTER.EPSG -> EPSG code of raster file
