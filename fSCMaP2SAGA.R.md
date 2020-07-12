@@ -9,7 +9,7 @@ https://github.com/terrasys/ScaleP/blob/master/functions/fSCMaP2SAGA.R
 * SCMaP.PF -> prefix of coverted SAGA GRID files
 * SCMaP.FRM -> format of SCMaP raster file
 * OUT.DIR -> directory with result
-
+* EXTENT = TRUE -> optional export of an extent shape file
 
 ### Result
-* [RASTER.DIR][RASTER.FILE].shp -> Shape file of converting result
+* SCMAP[1-X].sgrd  -> raster files representing single SCMaP bands
