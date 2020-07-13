@@ -1,9 +1,9 @@
 # Welcome to the ScaleP wiki! 
 
 ScaleP is a collection of R functions for the scale-specific prediction of soil properties. The relation between the functions are visualized in Figure 1. Accordingly, three types can be distinguished:
-1. PreProzessing functions enable mosaicing of BKG DEM files ([fMosaicBKG.R](https://github.com/terrasys/ScaleP/wiki/fMosaicBKG)), the cropping and masking of raster files ([fCropRaster.R](https://github.com/terrasys/ScaleP/wiki/fCropRaster)), the aggregation and converting of raster files to polygon shape files ([fGrid2Poly.R](https://github.com/terrasys/ScaleP/wiki/fGridPoly)) and converting of any raster files format to SAGA GRID format ([fSCMaP2SAGA.R](https://github.com/terrasys/ScaleP/wiki/fSCMaP2SAGA)).
-2. Parametrization functions provide multi-scale terrain attributes ([fTerrA.R](https://github.com/terrasys/ScaleP/wiki/fTerrA)) and the coupling of raster files with polygon shape files ([fZonaSt.R](https://github.com/terrasys/ScaleP/wiki/fZonaSt)).
-3. The actual maschine learning process chain starts with a recursive feature elemination procedure ([fRFE.R](https://github.com/terrasys/ScaleP/wiki/fRFE.R)). The prediction of soil classes and numeric soil parameters can be carried out by applying the functions fClasP.R and fNumP.R.
+1. PreProzessing functions enable mosaicing of BKG DEM files ([fMosaicBKG](https://github.com/terrasys/ScaleP/wiki/fMosaicBKG)), the cropping and masking of raster files ([fCropRaster](https://github.com/terrasys/ScaleP/wiki/fCropRaster)), the aggregation and converting of raster files to polygon shape files ([fGrid2Poly](https://github.com/terrasys/ScaleP/wiki/fGridPoly)) and converting of any raster files format to SAGA GRID format ([fSCMaP2SAGA](https://github.com/terrasys/ScaleP/wiki/fSCMaP2SAGA)).
+2. Parametrization functions provide multi-scale terrain attributes ([fTerrA.R](https://github.com/terrasys/ScaleP/wiki/fTerrA)) and the coupling of raster files with polygon shape files ([fZonaSt](https://github.com/terrasys/ScaleP/wiki/fZonaSt)).
+3. The actual maschine learning process chain starts with a recursive feature elemination procedure ([fRFE](https://github.com/terrasys/ScaleP/wiki/fRFE)). The prediction of soil classes and numeric soil parameters can be carried out by applying the functions fClasP.R and fNumP.R.
 
 
 <figure>
