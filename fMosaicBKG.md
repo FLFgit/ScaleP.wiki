@@ -14,4 +14,4 @@ https://github.com/terrasys/ScaleP/blob/master/functions/fMosaicBKG.R
 * RASTER.FRM -> raster format (asc, tif)
 
 ### Result
-* [MOSAIC.NAME].[RASTER.FRM] -> mosaic result
+* [MOSAIC.DIR][MOSAIC.NAME].[RASTER.FRM] -> mosaic result
