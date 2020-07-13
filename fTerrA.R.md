@@ -27,5 +27,5 @@ https://github.com/terrasys/ScaleP/blob/master/functions/fTerrA.R
 * P.TPI3 -> number of calucation variants (scale parameter)
 
 ### Result
-* names\_TA.txt -> conversion table of terrain attributes names and resulting raster files
+* names\_TA.txt -> conversion table of terrain attribute names and resulting raster files
 * TA[1…n].sgrd -> names of resulting raster files using prefix TA.PF and file number
