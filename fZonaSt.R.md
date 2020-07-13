@@ -1,7 +1,7 @@
 Zonal statistics of raster files
 
 ### Source
-https://github.com/terrasys/ScaleP/blob/master/functions/fZonaSt.R
+https://github.com/terrasys/ScaleP/blob/master/functions/fZonaSt
 
 ### Parameter
 * RASTER.DIR -> directory containing raster file
