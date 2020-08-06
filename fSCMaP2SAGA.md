@@ -1,4 +1,4 @@
-Function to convert multi.dimensional SCMaP file to single SAGA GRID files
+Function to convert multi-dimensional SCMaP file to single SAGA GRID files
 
 ### Source
 https://github.com/terrasys/ScaleP/blob/master/functions/fSCMaP2SAGA.R
