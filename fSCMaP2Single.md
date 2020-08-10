@@ -1,4 +1,4 @@
-Function to convert multi-dimensional SCMaP file to single SAGA GRID files
+Function to convert multi-dimensional SCMaP file to single raster files
 
 ### Source
 https://github.com/terrasys/ScaleP/blob/master/functions/fSCMaP2Single.R
@@ -10,6 +10,8 @@ https://github.com/terrasys/ScaleP/blob/master/functions/fSCMaP2Single.R
 * SCMaP.FRM -> format of SCMaP raster file
 * OUT.DIR -> directory with result
 * EXTENT = TRUE -> optional export of an extent shape file
+* RECSALE = TRUE -> rescale pixel values between 0 and 1
+* OUT.FRM -> determine output format (".sgrd" = SAGA GRID, ".asc" = ESRI asc, ".tif" = GeoTiff)
 
 ### Result
-* SCMAP[1-X].sgrd  -> raster files representing single SCMaP bands
+* SCMAP[1-X].[OUT.FRM]  -> raster files representing single SCMaP bands
