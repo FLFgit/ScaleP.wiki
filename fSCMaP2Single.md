@@ -1,7 +1,7 @@
 Function to convert multi-dimensional SCMaP file to single SAGA GRID files
 
 ### Source
-https://github.com/terrasys/ScaleP/blob/master/functions/fSCMaP2SAGA.R
+https://github.com/terrasys/ScaleP/blob/master/functions/fSCMaP2Single.R
 
 ### Parameter
 * SCMaP.DIR -> directory containing SCMaP file
