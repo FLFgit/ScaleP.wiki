@@ -7,7 +7,7 @@ ScaleP is a collection of R functions for the scale-specific prediction of soil 
 
 
 <figure>
-<img src="https://github.com/terrasys/ScaleP/blob/master/input/ScaleP_workflow.png" width=75% />
+<img src="https://github.com/terrasys/ScaleP/blob/master/input/workflow.png" width=75% />
 <div<figcaption>Figure 1: Relations between ScaleP functions</figcaption></div>
 </figure>
 
