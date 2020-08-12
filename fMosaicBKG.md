@@ -8,7 +8,6 @@ https://github.com/terrasys/ScaleP/blob/master/functions/fMosaicBKG.R
 * VECTOR.FILE -> name of test site shape file  
 * VECTOR.GRID -> name of shape file representing BKG DEM tiles
 * MOSAIC.DIR -> directory with resulting mosaic
-* RASTER.EPSG -> EPSG code of BGK DEM tiles
 * MOSAIC.NAME -> mosaic name
 * AGGREGATE -> aggregration factor
 * RASTER.FRM -> raster format (asc, tif)
