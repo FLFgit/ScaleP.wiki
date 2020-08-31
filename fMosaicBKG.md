@@ -11,6 +11,10 @@ https://github.com/terrasys/ScaleP/blob/master/functions/fMosaicBKG.R
 * MOSAIC.NAME -> mosaic name
 * AGGREGATE -> aggregration factor
 * RASTER.FRM -> raster format (asc, tif)
+* EXTENT = TRUE -> extent of vector file should be derived
+* EXTENT.NAME -> if EXTENT = TRUE then indicate name of resulting EXTENT shape file
 
 ### Result
 * [MOSAIC.DIR][MOSAIC.NAME].[RASTER.FRM] -> mosaic result
+* [MOSAIC.DIR][EXTENT.NAME].[shp] -> shape file of EXTENT shape file
+ 
