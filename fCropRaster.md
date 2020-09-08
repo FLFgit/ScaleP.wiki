@@ -14,4 +14,4 @@ https://github.com/terrasys/ScaleP/blob/master/functions/fCropRaster.R
 * EXTENT=FALSE -> Option: using extent or mask for cropping
 
 ### Result
-* [RASTER.DIR][RASTER.GRD]_CROP.[RASTER.FRM] ->	name of resulting raster file
+* [RASTER.DIR][RASTER.GRD]_CROP[RASTER.FRM] ->	name of resulting raster file
