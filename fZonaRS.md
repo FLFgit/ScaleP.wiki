@@ -1,7 +1,7 @@
 Zonal statistics of one- or multi-dimensional raster files
 
 ### Source
-https://github.com/terrasys/ScaleP/blob/master/functions/fZonaTA.R
+https://github.com/terrasys/ScaleP/blob/master/functions/fZonaRS.R
 
 ### Parameter
 * RASTER.DIR -> directory containing raster files in SAGA GIS format (*.sgrd)
