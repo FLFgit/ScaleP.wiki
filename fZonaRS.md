@@ -1,4 +1,4 @@
-Zonal statistics of of raster stacks
+Zonal statistics of one- or multi-dimensional raster files
 
 ### Source
 https://github.com/terrasys/ScaleP/blob/master/functions/fZonaTA.R
@@ -8,4 +8,4 @@ https://github.com/terrasys/ScaleP/blob/master/functions/fZonaTA.R
 * RASTER.FILE -> name of raster file
 * RU.DIR -> directory containing reference unit (RU) file
 * RU.SHP -> name of reference unit (RU) file
-* RS.PF -> prefix of resulting columns
+* RS.PF -> prefix of resulting columns with raster file values
