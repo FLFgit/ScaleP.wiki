@@ -8,4 +8,4 @@ https://github.com/terrasys/ScaleP/blob/master/functions/fZonaTA.R
 * RASTER.FILE -> name of raster file
 * RU.DIR -> directory containing reference unit (RU) file
 * RU.SHP -> name of reference unit (RU) file
-* RS.PF -> prefix of raster file
+* RS.PF -> prefix of resulting columns
