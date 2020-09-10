@@ -14,7 +14,7 @@ https://github.com/terrasys/ScaleP/blob/master/functions/fRFE.R
 * T.PM -> column name of target parameter in SAMPLE.SHP
 * PM -> prefix of explaning attributes, which should be considered
 * CLASS=TRUE -> option: classifiation is TRUE
-* UPTRAIN=TRUE -> option: if CLASS=TRUE, UPTRAIN function is TRUE
+* UPTRAIN=TRUE -> option: if CLASS=TRUE, UPTRAIN function for balancing of unequally distributed classes is TRUE
 * NORMALIZATION=TRUE -> option: normalization of explaining attributes
 
 ### Result
