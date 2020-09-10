@@ -18,6 +18,8 @@ https://github.com/terrasys/ScaleP/blob/master/functions/fNumP.R
 ### Result
 * [RU.SHP]-[SAMPLE.SHP]_[T.PM]_MODEL-[M.TRAIN]_part[PART*100]_train.shp -> shape file of training data set
 * [RU.SHP]-[SAMPLE.SHP]_[T.PM]_MODEL-[M.TRAIN]_part[PART*100]_test.shp -> shape file of test data set
+* [RU.SHP]-[SAMPLE.SHP]_[T.PM]_MODEL-[M.TRAIN]_part[PART*100]_test.shp -> shape file of test data set
+* [RU.SHP]-[SAMPLE.SHP]_[T.PM]_MODEL-[M.TRAIN]_DP.pdf -> density plot of target parameters based on training and test data sets
 * [RU.SHP]-[SAMPLE.SHP]_[T.PM]_MODEL-[M.TRAIN]_VarImp.csv -> variable-specific variable importance
 * [RU.SHP]-[SAMPLE.SHP]_[T.PM]_MODEL-[M.TRAIN]_CV.csv -> accuracy metrics based on cross validation representing internal model performance
 * [RU.SHP]-[SAMPLE.SHP]_[T.PM]_MODEL-[M.TRAIN]_ACCtrain.csv -> accuracy metrics based on linear regression between predicted and observed parameters related to training data set
