@@ -1,4 +1,4 @@
-Function to Function for the [Num]erical [P]rediction of soil parameters
+Function for [Num]erical [P]redictions
 
 ### Source
 https://github.com/terrasys/ScaleP/blob/master/functions/fNumP.R
