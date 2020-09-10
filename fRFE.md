@@ -11,10 +11,11 @@ https://github.com/terrasys/ScaleP/blob/master/functions/fRFE.R
 * PART -> proportion of training and test data set [0...1]
 * OUT.DIR -> directory containing resulting files
 * EPSG -> EPSG code of all data
-* T.PM -> column name of target parameter in TRAIN.SHP
-* PF.PM -> prefix of explaning attributes, which should be considered
+* T.PM -> column name of target parameter in SAMPLE.SHP
+* PM -> prefix of explaning attributes, which should be considered
 * CLASS=TRUE -> option: classifiation is TRUE
 * UPTRAIN=TRUE -> option: if CLASS=TRUE, UPTRAIN function is TRUE
+* NORMALIZATION=TRUE -> option: normalization of explaining attributes
 
 ### Result
 * [SAMPLE.SHP]_[T.PM]_RFE-BV.txt -> list of best performing variables
