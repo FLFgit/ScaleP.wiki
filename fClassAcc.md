@@ -1,7 +1,7 @@
 Function function for the evaluation of classifications 
 
 ### Source
-https://github.com/terrasys/ScaleP/blob/master/functions/fEvaluate.R
+https://github.com/terrasys/ScaleP/blob/master/functions/fClassAcc.R
 
 ### Parameter
 * actual -> observed classes
