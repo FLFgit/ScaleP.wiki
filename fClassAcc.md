@@ -1,4 +1,4 @@
-Function function for the evaluation of classifications 
+Function for the evaluation of classifications 
 
 ### Source
 https://github.com/terrasys/ScaleP/blob/master/functions/fClassAcc.R
