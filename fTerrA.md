@@ -18,8 +18,8 @@ https://github.com/terrasys/ScaleP/blob/master/functions/fTerrA.R
 * P.MBI2 -> maximum parameter (transfer constant Tcurvature)
 * P.MBI3 -> number of calucation variants (transfer constant Tcurvature)
 * NH=TRUE -> option: NH calculation is TRUE
-* P.NH1 -> minimal parameter (smoothing parameter T) \\
-* P.NH2 -> maximal parameter (smoothing parameter T) \\
+* P.NH1 -> minimal parameter (smoothing parameter T)
+* P.NH2 -> maximal parameter (smoothing parameter T)
 * P.NH3 -> number of calucation variants (smoothing parameter T)
 * TPI=TRUE -> option: NH calculation is TRUE
 * P.TPI1 -> minimum parameter (scale parameter)
