@@ -23,6 +23,6 @@ https://github.com/FLFgit/ScaleP/blob/master/functions/fClasP.R
 * [RU.SHP]-[SAMPLE.SHP]_[T.PM]_MODEL-[M.TRAIN]_VarImp.csv -> variable-specific variable importance
 * [RU.SHP]-[SAMPLE.SHP]_[T.PM]_MODEL-[M.TRAIN]_CV.csv -> global accuracy metrics based on cross validation representing internal model performance
 * [RU.SHP]-[SAMPLE.SHP]_[T.PM]_MODEL-[M.TRAIN]_CM.csv -> confusion matrix based on prediction to the training data set
-* [RU.SHP]-[SAMPLE.SHP]_[T.PM]_MODEL-[M.TRAIN]_AM.csv -> accuracy metrics based on prediction to the training data set by applying function [fEvaluate](https://github.com/terrasys/ScaleP/wiki/fEvaluate).
+* [RU.SHP]-[SAMPLE.SHP]_[T.PM]_MODEL-[M.TRAIN]_AM.csv -> accuracy metrics based on prediction to the training data set by applying function [fEvaluate](https://github.com/FLFgit/ScaleP/wiki/fEvaluate).
 * [RU.SHP]-[SAMPLE.SHP]_[T.PM]_MODEL-[M.TRAIN]_BP.pdf -> barplot of predicted classes
 * [RU.SHP]-[SAMPLE.SHP]_[T.PM]_MODEL-[M.TRAIN]_part[PART*100].shp -> optional: shape file with explaining parameters and prediction result (column [T.CLASS]_SIM)
