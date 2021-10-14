@@ -1,7 +1,7 @@
 Function to filter shape files (reference units)
 
 ### Source
-https://github.com/terrasys/ScaleP/blob/master/functions/fFilter.R
+https://github.com/FLFgit/ScaleP/blob/master/functions/fFilter.R
 
 ### Parameter
 * RU.DIR -> directory containing reference unit (RU) file
