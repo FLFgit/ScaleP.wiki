@@ -1,7 +1,7 @@
 Zonal statistics of terrain attributes
 
 ### Source
-https://github.com/terrasys/ScaleP/blob/master/functions/fZonaTA.R
+https://github.com/FLFgit/ScaleP/blob/master/functions/fZonaTA.R
 
 ### Parameter
 * RASTER.DIR -> directory containing raster files in SAGA GIS format (*.sgrd)
