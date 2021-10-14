@@ -1,7 +1,7 @@
 Function to derive terrain attributes using SAGA GIS
 
 ### Source
-https://github.com/terrasys/ScaleP/blob/master/functions/fTerrA.R
+https://github.com/FLFgit/ScaleP/blob/master/functions/fTerrA.R
 
 ### Parameter
 * DEM.DIR -> directory containing digital elevation model (DEM)
