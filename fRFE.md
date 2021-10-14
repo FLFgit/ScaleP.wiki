@@ -1,7 +1,7 @@
 Function to [R]ecursive [F]eature [E]limination for the prediction of soil classes and numeric parameters
 
 ### Source
-https://github.com/terrasys/ScaleP/blob/master/functions/fRFE.R
+https://github.com/FLFgit/ScaleP/blob/master/functions/fRFE.R
 
 ### Parameter
 * RU.DIR -> directory containing reference unit (RU) file
