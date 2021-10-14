@@ -1,7 +1,7 @@
 Function for [Num]erical [P]redictions
 
 ### Source
-https://github.com/terrasys/ScaleP/blob/master/functions/fNumP.R
+https://github.com/FLFgit/ScaleP/blob/master/functions/fNumP.R
 
 ### Parameter
 * RU.DIR -> directory containing reference unit (RU) file
