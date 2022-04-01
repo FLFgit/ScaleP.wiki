@@ -15,6 +15,6 @@ https://github.com/FLFgit/ScaleP/blob/master/functions/fMosaicBKG.R
 * EXTENT.NAME -> if EXTENT = TRUE then indicate name of resulting EXTENT shape file
 
 ### Result
-* [MOSAIC.DIR][MOSAIC.NAME].[RASTER.FRM] -> mosaic result
-* [MOSAIC.DIR][EXTENT.NAME].[shp] -> shape file of EXTENT shape file
+* [MOSAIC.DIR][MOSAIC.NAME].[RASTER.FRM] -> mosaic result (EPSG 25832)
+* [MOSAIC.DIR][EXTENT.NAME].[shp] -> shape file of EXTENT shape file (EPSG 25832)
  
